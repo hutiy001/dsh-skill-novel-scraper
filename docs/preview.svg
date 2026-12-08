@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="A novel title fans out to several candidate sites, the highest-scoring one is chosen, and its chapters merge into one clean text file">
+  <defs>
+    <marker id="ns-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#7c8b98"/>
+    </marker>
+  </defs>
+
+  <!-- 左：书名（一本合起的书） -->
+  <g fill="none" stroke="#2f6f8f" stroke-width="2.6" stroke-linejoin="round">
+    <path d="M44 92 h34 a6 6 0 0 1 6 6 v116 a6 6 0 0 1 -6 6 h-34 a6 6 0 0 1 -6 -6 v-116 a6 6 0 0 1 6 -6 z"/>
+    <path d="M56 92 v128"/>
+    <path d="M44 92 h-0.1"/>
+  </g>
+  <g fill="none" stroke="#2f6f8f" stroke-width="2.2" stroke-linecap="round" opacity="0.55">
+    <path d="M68 112 h10"/>
+    <path d="M68 126 h10"/>
+    <path d="M68 140 h10"/>
+  </g>
+
+  <!-- 连线：书名 -> 候选站点 -->
+  <g fill="none" stroke="#7c8b98" stroke-width="2" stroke-linecap="round" marker-end="url(#ns-arrow)">
+    <path d="M96 154 C 126 154, 132 76, 166 76"/>
+    <path d="M96 154 C 126 154, 132 154, 166 154"/>
+    <path d="M96 154 C 126 154, 132 232, 166 232"/>
+  </g>
+
+  <!-- 中：三个候选站点，条形表示评分高低 -->
+  <g fill="none" stroke="#9aa7b1" stroke-width="2" stroke-linejoin="round">
+    <rect x="170" y="54" width="132" height="44" rx="7"/>
+    <rect x="170" y="132" width="132" height="44" rx="7"/>
+    <rect x="170" y="210" width="132" height="44" rx="7"/>
+  </g>
+  <g fill="#c8d2da">
+    <rect x="182" y="80" width="66" height="6" rx="3"/>
+    <rect x="182" y="158" width="44" height="6" rx="3"/>
+    <rect x="182" y="236" width="26" height="6" rx="3"/>
+  </g>
+  <!-- 选中标记：第一行高亮 -->
+  <g fill="none" stroke="#2f6f8f" stroke-width="2.8" stroke-linejoin="round">
+    <rect x="170" y="54" width="132" height="44" rx="7"/>
+  </g>
+  <circle cx="288" cy="68" r="9" fill="#2f6f8f"/>
+  <path d="M283.5 68 l3.4 3.6 l6-7" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 连线：选中站点 -> 成品 -->
+  <g fill="none" stroke="#7c8b98" stroke-width="2" stroke-linecap="round" marker-end="url(#ns-arrow)">
+    <path d="M306 76 C 348 76, 352 154, 392 154"/>
+  </g>
+  <g fill="none" stroke="#c8d2da" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 5">
+    <path d="M306 154 C 340 154, 350 154, 388 154"/>
+    <path d="M306 232 C 340 232, 350 154, 388 154"/>
+  </g>
+
+  <!-- 右：合并后的单个 TXT -->
+  <g fill="none" stroke="#2f6f8f" stroke-width="2.6" stroke-linejoin="round">
+    <path d="M396 44 h108 l40 40 v172 a8 8 0 0 1 -8 8 h-140 a8 8 0 0 1 -8 -8 v-204 a8 8 0 0 1 8 -8 z"/>
+    <path d="M504 44 v40 h40"/>
+  </g>
+  <!-- 章节标题与正文行 -->
+  <g fill="#2f6f8f">
+    <rect x="412" y="80" width="72" height="7" rx="3.5"/>
+    <rect x="412" y="140" width="72" height="7" rx="3.5"/>
+    <rect x="412" y="200" width="72" height="7" rx="3.5"/>
+  </g>
+  <g fill="#c8d2da">
+    <rect x="412" y="98" width="112" height="5" rx="2.5"/>
+    <rect x="412" y="110" width="112" height="5" rx="2.5"/>
+    <rect x="412" y="122" width="76" height="5" rx="2.5"/>
+
+    <rect x="412" y="158" width="112" height="5" rx="2.5"/>
+    <rect x="412" y="170" width="96" height="5" rx="2.5"/>
+    <rect x="412" y="182" width="112" height="5" rx="2.5"/>
+
+    <rect x="412" y="218" width="96" height="5" rx="2.5"/>
+    <rect x="412" y="230" width="112" height="5" rx="2.5"/>
+  </g>
+  <!-- 广告被剥掉的示意：两段虚线碎块飞出 -->
+  <g fill="none" stroke="#d8b4b4" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 4">
+    <path d="M536 104 l26 -18"/>
+    <path d="M536 176 l26 -18"/>
+  </g>
+  <g fill="none" stroke="#d8b4b4" stroke-width="2" stroke-linecap="round">
+    <path d="M570 82 l8 8 M578 82 l-8 8"/>
+    <path d="M570 154 l8 8 M578 154 l-8 8"/>
+  </g>
+</svg>

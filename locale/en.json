@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Web novel scraper skill",
+    "description": "Ships the web-novel scraping flow as a global skill any agent can load in any session. Triggered by requests to download, crawl, or batch-collect a web novel, either by novel title or by table-of-contents URL. With only a title it searches for candidate sites and scores them by chapter count, title match, and sampled body-text yield; given a URL it runs a deterministic path instead. Fetched chapters pass a three-layer ad filter (whole-line noise, in-paragraph ads, repeated watermarks) before being merged into one reader-friendly UTF-8 TXT, which by default embeds no table of contents so the reader generates chapter bookmarks itself. Two post-processing scripts are included for Fanqie's private-use-area font obfuscation and for leftover Traditional characters. The core scraper has no third-party dependencies and runs on Python 3.8 or newer; the skill body is re-read from assets/ on every load, so editing SKILL.md takes effect immediately without reinstalling.",
+    "detail": "docs/DETAIL.md"
+  }
+}

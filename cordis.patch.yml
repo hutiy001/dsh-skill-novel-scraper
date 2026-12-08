@@ -1,0 +1,7 @@
+# 小说抓取器技能 bundle
+# 只插一行：把 assets/novel-scraper/SKILL.md 注册进 ctx.skills，
+# 供任意 Agent 在任何会话的技能目录中发现并加载。
+# 不挂工具、不改预设、不改其它插件配置，因此不需要 realm/isolation 处理。
+- insert:
+    - id: skill-novel-scraper
+      name: dsh-skill-novel-scraper

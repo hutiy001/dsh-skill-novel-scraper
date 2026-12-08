@@ -1,0 +1,39 @@
+{
+  "name": "dsh-skill-novel-scraper",
+  "version": "1.0.0",
+  "description": "小说抓取器技能插件：只给书名或目录页 URL 就能联网找源、比选最优站点、逐章抓取正文并剥离广告，合并为单个 UTF-8 TXT。",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "dsh",
+    "dsh-bundle",
+    "dsh-skill",
+    "novel",
+    "scraper",
+    "小说",
+    "抓取"
+  ],
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale",
+    "assets",
+    "docs",
+    "README.md"
+  ],
+  "dsh": {
+    "displayName": "小说抓取器技能",
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

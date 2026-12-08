@@ -1,0 +1,27 @@
+# 依赖与构建产物
+node_modules/
+*.tgz
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 抓取产物：正文 TXT 与断点续传缓存体积大、且涉及版权内容，不入库
+*.txt
+!requirements.txt
+.novel-grab-cache/
+novels/
+output/
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时文件
+*.tmp
+*.bak
+*.log
