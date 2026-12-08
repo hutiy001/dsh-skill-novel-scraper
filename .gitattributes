@@ -1,0 +1,17 @@
+# 统一换行：仓库内一律 LF，检出时由各平台决定
+* text=auto eol=lf
+
+# 明确按文本处理
+*.md   text eol=lf
+*.json text eol=lf
+*.yml  text eol=lf
+*.js   text eol=lf
+*.py   text eol=lf
+*.svg  text eol=lf
+
+# 二进制资源不参与换行转换
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.webp binary
+*.zip  binary
